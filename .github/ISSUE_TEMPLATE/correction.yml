@@ -1,0 +1,25 @@
+name: Correction
+description: Something in these notes is wrong or out of date
+title: "correction: "
+labels: ["type/docs"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File and section
+      placeholder: CONTRIBUTION-LOG.md, row for ...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say, and the source
+      description: Link the upstream page, release note or other source that shows the correct information.
+    validations:
+      required: true

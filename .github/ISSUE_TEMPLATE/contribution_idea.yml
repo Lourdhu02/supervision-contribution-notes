@@ -1,0 +1,52 @@
+name: Contribution idea
+description: Suggest a supervision problem worth investigating and recording here
+title: "idea: "
+labels: ["status/planned"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is for ideas to investigate before anything is filed upstream. Bugs in supervision itself go to https://github.com/roboflow/supervision/issues. Do not post private datasets, credentials or security details.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of supervision
+      options:
+        - Dataset loaders and exporters
+        - Slicer
+        - Masks
+        - Detections and geometry
+        - VLM output parsers
+        - CI and packaging
+        - Typing
+        - Cookbooks and examples
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What goes wrong or is missing, and the real data or use case that shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: upstream
+    attributes:
+      label: Upstream search
+      description: Links to related upstream issues and pull requests, open or merged, or "none found".
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: supervision version or commit
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched open and merged upstream issues and pull requests.
+          required: true
+        - label: This issue contains no private data, credentials or security details.
+          required: true

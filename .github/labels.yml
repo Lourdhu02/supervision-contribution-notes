@@ -1,0 +1,59 @@
+# Source of truth for repository labels. See docs/MAINTAINING.md.
+
+- name: type/issue-report
+  color: "d73a4a"
+  description: An issue filed upstream
+- name: type/pull-request
+  color: "0e8a16"
+  description: A pull request opened upstream
+- name: type/review
+  color: "5319e7"
+  description: A review left on someone else's upstream pull request
+- name: type/docs
+  color: "0075ca"
+  description: Documentation work, upstream or in these notes
+
+- name: status/planned
+  color: "c5def5"
+  description: Not yet opened upstream
+- name: status/upstream-open
+  color: "fbca04"
+  description: Open upstream and waiting on review or a reply
+- name: status/merged
+  color: "2ea44f"
+  description: Merged upstream
+- name: status/closed
+  color: "6a737d"
+  description: Closed upstream without merging
+- name: status/blocked
+  color: "b60205"
+  description: Waiting on something outside this work, such as a maintainer decision
+
+- name: area/datasets
+  color: "1d76db"
+  description: YOLO, COCO, Pascal VOC and LabelMe loaders and exporters
+- name: area/slicer
+  color: "1d76db"
+  description: The slicer for large images
+- name: area/masks
+  color: "1d76db"
+  description: Mask encoding and large-mask performance
+- name: area/detections
+  color: "1d76db"
+  description: Detections and geometry, including oriented boxes (upstream #2318)
+- name: area/vlm-parsers
+  color: "1d76db"
+  description: VLM output parsers
+- name: area/ci
+  color: "1d76db"
+  description: Upstream CI and packaging
+- name: area/typing
+  color: "1d76db"
+  description: Static typing (upstream #1021)
+- name: area/cookbook
+  color: "1d76db"
+  description: Cookbooks and examples
+
+- name: dependencies
+  color: "ededed"
+  description: Dependabot updates to GitHub Actions

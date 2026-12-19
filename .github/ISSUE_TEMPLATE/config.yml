@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Bug or feature request for supervision
+    url: https://github.com/roboflow/supervision/issues
+    about: Problems with supervision itself belong in the upstream repository.
+  - name: Question about these notes
+    url: https://github.com/Lourdhu02/supervision-contribution-notes/discussions
+    about: Ask questions and discuss the plan here.
